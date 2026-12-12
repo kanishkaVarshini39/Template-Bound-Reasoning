@@ -6,4 +6,10 @@ Small language models are routinely fine-tuned with one prompt template and then
      Q2. What decides transfer? Template similarity, the base model’s competence, or something else?
      Q3. Where does it happen? At which layers does template dependence appear?
 
+## Overview
+
+Base model: `Qwen/Qwen2.5-1.5B-Instruct`. We fine-tune three LoRA adapters that
+are identical except for the prompt template used to wrap training examples
+(Alpaca, ChatML, Neutral), then evaluate every model under every template on
+GSM8K and analyze the internal representations.
  
