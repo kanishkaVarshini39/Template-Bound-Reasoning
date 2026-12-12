@@ -89,8 +89,8 @@ python second_seed/phase0_eval_hf_greedy.py   # greedy accuracy + leakage count
 
 ## Findings
 
-1. Capability is template-invariant, and the template depen- dence lives entirely in access. 
-2. Cross-template access transfer is asymmetric, and is pre- dicted by neither template similarity nor base competence.
-3. What governs transfer is the base model’s failure mode at the target template. 
-4. The template dependence has a representational signature in the mid-to-late layers.
+* Capability is template-invariant, and the template depen- dence lives entirely in access. 
+* Cross-template access transfer is asymmetric, and is pre- dicted by neither template similarity nor base competence.
+* What governs transfer is the base model’s failure mode at the target template. 
+* The template dependence has a representational signature in the mid-to-late layers.
 
