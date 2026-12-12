@@ -86,3 +86,11 @@ python second_seed/sft_alpaca_seed123.py
 python second_seed/sft_neutral_seed123.py
 python second_seed/phase0_eval_hf_greedy.py   # greedy accuracy + leakage count
 ```
+
+## Findings
+
+Capability is template-invariant, and the template depen- dence lives entirely in access. 
+Cross-template access transfer is asymmetric, and is pre- dicted by neither template similarity nor base competence.
+What governs transfer is the base model’s failure mode at the target template. 
+The template dependence has a representational signature in the mid-to-late layers.
+
